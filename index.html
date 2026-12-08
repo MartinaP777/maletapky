@@ -318,14 +318,9 @@ input[type=email],input[type=text]{width:100%;min-height:50px;padding:10px 16px;
  <div class="wrap">
   <div>
    <h2 id="free-h">Zimní hledání stínů zdarma</h2>
-   <p class="lead">Napište e-mail a pošlu vám hru, kde děti hledají stín tučňáka, sněhuláka a dalších zimních kamarádů. Občas pak přidám tip na hru nebo novinku, odhlásit se můžete jedním kliknutím.</p>
-   <form id="leadForm" novalidate>
-    <label for="lead-email">Váš e-mail</label>
-    <input id="lead-email" type="email" autocomplete="email" placeholder="jana@email.cz" required>
-    <label class="check"><input id="lead-gdpr" type="checkbox" required>Souhlasím se zasíláním e-mailů od Malých ťapek a se zpracováním e-mailu podle <a href="podminky.html#osobni-udaje">zásad ochrany osobních údajů</a>.</label>
-    <button class="btn" type="submit">Poslat hru zdarma</button>
-    <div class="ok" id="leadOk" role="status"></div>
-   </form>
+   <p class="lead">Děti hledají, komu patří který stín: tučňák, sněhulák a další zimní kamarádi. Klikněte, zadejte e-mail a hru vám hned pošlu zdarma.</p>
+   <p><a class="btn" href="https://form.simpleshop.cz/a0gXA/buy/">Chci hru zdarma</a></p>
+   <p class="note">Hra přijde jako PDF do e-mailu. Žádné další e-maily vám bez souhlasu posílat nebudu.</p>
   </div>
   <img src="img/stiny.jpg" alt="Obálka hry Zimní hledání stínů" loading="lazy">
  </div>
@@ -445,12 +440,6 @@ details p{margin:0;padding:0 20px 18px;color:var(--soft)}
  document.getElementById('dlgClose').addEventListener('click',close);
  dlg.addEventListener('click',e=>{if(e.target===dlg)close()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
- const f=document.getElementById('leadForm'),ok=document.getElementById('leadOk');
- f.addEventListener('submit',e=>{e.preventDefault();const em=document.getElementById('lead-email'),g=document.getElementById('lead-gdpr');
-  ok.style.display='block';
-  if(!/^\S+@\S+\.\S+$/.test(em.value)){ok.textContent='Zkontrolujte prosím e-mailovou adresu.';em.focus();return}
-  if(!g.checked){ok.textContent='Pro zaslání hry potřebuji váš souhlas.';return}
-  ok.textContent='Děkuji! Po napojení webu vám sem dorazí hra do e-mailu.';f.reset()});
 }
 </script>
 </body>
