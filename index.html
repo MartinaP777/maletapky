@@ -41,6 +41,7 @@ a{color:inherit}
 .logo svg{width:38px;height:38px}
 .menu{display:flex;gap:4px 20px;flex-wrap:wrap;font-weight:700}
 .menu a{text-decoration:none;padding:8px 2px}.menu a:hover{color:var(--sky)}
+.menu a.cart{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:10px;background:var(--sky);color:#fff;box-shadow:0 2px 0 var(--skyDeep)}.menu a.cart:hover{color:#fff;transform:translateY(-1px)}.menu a.cart svg{width:20px;height:20px}
 @media(max-width:600px){.menu{font-size:15px;gap:2px 14px}.logo{font-size:23px}}
 </style>
 <header class="nav">
@@ -51,6 +52,7 @@ a{color:inherit}
   </a>
   <nav class="menu" aria-label="Hlavní menu">
    <a href="#hry">Balíčky</a><a href="#jednotlive">Jednotlivé hry</a><a href="#zdarma">Hra zdarma</a><a href="#o-mne">O mně</a><a href="#otazky">Otázky</a>
+   <a class="cart" href="https://form.simpleshop.cz/rkrm8/buy/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.5l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.3a1.5 1.5 0 0 0 1.5-1.1L21 8H6.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="19.5" r="1.6" fill="currentColor"/><circle cx="17" cy="19.5" r="1.6" fill="currentColor"/></svg>Košík</a>
   </nav>
  </div>
 </header>
@@ -116,7 +118,7 @@ a{color:inherit}
   <div class="steps">
    <div class="step">
     <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="var(--skyField)"/><rect x="18" y="22" width="28" height="22" rx="4" fill="var(--sky)"/><path d="M24 22v-4a8 8 0 0 1 16 0v4" fill="none" stroke="var(--sky)" stroke-width="4"/></svg>
-    <div><h3>Vyberete hru</h3><p>V objednávce vyplníte e-mail a zaplatíte.</p></div>
+    <div><h3>Vyberete hru</h3><p>V objednávce vyplníte e-mail a zaplatíte. Víc her najednou si zaškrtnete v <a href="https://form.simpleshop.cz/rkrm8/buy/">košíku</a> a zaplatíte jen jednou.</p></div>
    </div>
    <div class="step">
     <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="var(--mint)"/><rect x="14" y="20" width="36" height="25" rx="4" fill="var(--green)"/><path d="M15 22l17 13 17-13" fill="none" stroke="#fff" stroke-width="3"/></svg>
